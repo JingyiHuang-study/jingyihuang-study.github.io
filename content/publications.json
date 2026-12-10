@@ -1,0 +1,50 @@
+{
+  "yolo-cdc": {
+    "access": "abstract-only",
+    "links": {},
+    "abstract": {
+      "en": "Object detection provides an important visual foundation for UAV-based traffic monitoring, urban inspection, and emergency search. In recent years, deep learning has driven continuous improvements in detection accuracy. However, small objects, dense occlusion, and scale variation in aerial images, together with the difficulty of fixed upsampling and direct concatenation in fully coordinating the spatial locations and content of cross-level features, have limited the further development of lightweight detectors. We address these problems by combining dynamic sampling with complementary cross-level fusion. Specifically, dynamic upsampling is first used to learn sampling locations and reconstruct the features to be fused, after which an improved lightweight cross-attention mechanism establishes information associations across different scales and performs adaptive aggregation, effectively improving inter-level fusion quality. By combining these mechanisms with the YOLOv8 framework, we propose a lightweight object detector, YOLO-CDC. YOLO-CDC comprises two key components: the Cross-Attention Difference-Consistency Module (CDC) and Dynamic Sampling Alignment (DSA). These components strengthen effective information aggregation during fusion and content-adaptive reconstruction before fusion, respectively, forming a fusion process in which dynamic sampling and cross-attention work synergistically. Experiments on multiple datasets, including UAV surveillance datasets, demonstrate the high performance of YOLO-CDC among YOLO-style detectors. Experimental results show that YOLO-CDC outperforms the comparison models by 11.04% and 7.03% on VisDrone and COCO, respectively, and also achieves competitive improvements on UA-DETRAC.",
+      "zh": "Object detection provides an important visual foundation for UAV-based traffic monitoring, urban inspection, and emergency search. In recent years, deep learning has driven continuous improvements in detection accuracy. However, small objects, dense occlusion, and scale variation in aerial images, together with the difficulty of fixed upsampling and direct concatenation in fully coordinating the spatial locations and content of cross-level features, have limited the further development of lightweight detectors. We address these problems by combining dynamic sampling with complementary cross-level fusion. Specifically, dynamic upsampling is first used to learn sampling locations and reconstruct the features to be fused, after which an improved lightweight cross-attention mechanism establishes information associations across different scales and performs adaptive aggregation, effectively improving inter-level fusion quality. By combining these mechanisms with the YOLOv8 framework, we propose a lightweight object detector, YOLO-CDC. YOLO-CDC comprises two key components: the Cross-Attention Difference-Consistency Module (CDC) and Dynamic Sampling Alignment (DSA). These components strengthen effective information aggregation during fusion and content-adaptive reconstruction before fusion, respectively, forming a fusion process in which dynamic sampling and cross-attention work synergistically. Experiments on multiple datasets, including UAV surveillance datasets, demonstrate the high performance of YOLO-CDC among YOLO-style detectors. Experimental results show that YOLO-CDC outperforms the comparison models by 11.04% and 7.03% on VisDrone and COCO, respectively, and also achieves competitive improvements on UA-DETRAC."
+    },
+    "title": "YOLO-CDC: Dynamic Sampling and Cross-Attention Difference-Consistency Fusion for Object Detection",
+    "author": "Jingyi Huang",
+    "citation_venue": "",
+    "status": {
+      "en": "Submitted",
+      "zh": "已投稿"
+    }
+  },
+  "relialoc": {
+    "access": "abstract-only",
+    "title": "ReliaLoc: Reliability-Aware Variational Transformer Inference for Heterogeneous Indoor Localization",
+    "author": "Jingyi Huang",
+    "venue": "UbiSense 2026",
+    "links": {},
+    "doi": null,
+    "abstract": {
+      "en": "Indoor localization systems often fail silently when unreliable sensing modalities still lead learned fusion models to output overconfident coordinates. This problem is common in heterogeneous smartphone localization, where WiFi scans may become sparse, BLE signals may drift, geomagnetic signatures may be disturbed, and inertial motion may accumulate bias. Existing learning-based fusion methods typically produce deterministic coordinates or estimate uncertainty only at the output level, without identifying which modality should be trusted online. We present ReliaLoc, a reliability-aware Bayesian inference framework for heterogeneous indoor localization. ReliaLoc represents asynchronous WiFi, BLE, geomagnetic, and inertial streams as typed sensing events, uses a cross-modal temporal Transformer to generate probabilistic pseudomeasurements and reliability priors, and maintains Gamma posteriors over modality precision. These reliability-weighted measurements are fused with inertial motion through an information-form Bayesian state filter, while floor-plan constraints serve as physical priors. Across two public benchmarks and a five-device campus deployment, ReliaLoc reduces P95 localization error by 32.8% under normal conditions and 38.5% under severe corruption, improves calibrated 90% coverage to 89.4%, detects failures with AUROC 0.91, and runs in 21.3 ms per update. These results show that online reliability inference can reduce high-confidence long-tail failures in commodity heterogeneous localization.",
+      "zh": "Indoor localization systems often fail silently when unreliable sensing modalities still lead learned fusion models to output overconfident coordinates. This problem is common in heterogeneous smartphone localization, where WiFi scans may become sparse, BLE signals may drift, geomagnetic signatures may be disturbed, and inertial motion may accumulate bias. Existing learning-based fusion methods typically produce deterministic coordinates or estimate uncertainty only at the output level, without identifying which modality should be trusted online. We present ReliaLoc, a reliability-aware Bayesian inference framework for heterogeneous indoor localization. ReliaLoc represents asynchronous WiFi, BLE, geomagnetic, and inertial streams as typed sensing events, uses a cross-modal temporal Transformer to generate probabilistic pseudomeasurements and reliability priors, and maintains Gamma posteriors over modality precision. These reliability-weighted measurements are fused with inertial motion through an information-form Bayesian state filter, while floor-plan constraints serve as physical priors. Across two public benchmarks and a five-device campus deployment, ReliaLoc reduces P95 localization error by 32.8% under normal conditions and 38.5% under severe corruption, improves calibrated 90% coverage to 89.4%, detects failures with AUROC 0.91, and runs in 21.3 ms per update. These results show that online reliability inference can reduce high-confidence long-tail failures in commodity heterogeneous localization."
+    },
+    "conference_source": "https://ubisense2026.github.io/papers.html#:~:text=ReliaLoc",
+    "citation_venue": "2nd International Workshop on Emerging Techniques in Ubiquitous Sensing and Interaction, 2026",
+    "status": {
+      "en": "Accepted",
+      "zh": "已录用"
+    }
+  },
+  "cim-vtc": {
+    "access": "abstract-only",
+    "links": {},
+    "abstract": {
+      "en": "This paper proposes a high-precision, low-power Linear Mixed-Domain Voltage-to-Time Converter (LMD-VTC) for Computing-in-Memory (CIM) applications. The proposed architecture deeply couples SRAM weight readout, encoding control, and analog computation logic at the physical level, achieving significant compression of the computation and conversion path. Unlike traditional linearization techniques relying on device matching, the proposed LMD-VTC employs a gain-adjustable transconductance mapping system. Through algebraic cancellation at the physical level, it effectively suppresses the impact of parasitic capacitance and threshold voltage variations on conversion linearity. Simulation results demonstrate that the design achieves a wide output swing of 506 ps in a deep submicron process, with average power consumption maintained below 40 uW. Compared to conventional constant-slope control schemes, the LMD-VTC exhibits enhanced robustness to PVT variations when processing continuous analog signal mapping, providing an efficient foundational cell for scalable mixed-domain computing arrays.",
+      "zh": "This paper proposes a high-precision, low-power Linear Mixed-Domain Voltage-to-Time Converter (LMD-VTC) for Computing-in-Memory (CIM) applications. The proposed architecture deeply couples SRAM weight readout, encoding control, and analog computation logic at the physical level, achieving significant compression of the computation and conversion path. Unlike traditional linearization techniques relying on device matching, the proposed LMD-VTC employs a gain-adjustable transconductance mapping system. Through algebraic cancellation at the physical level, it effectively suppresses the impact of parasitic capacitance and threshold voltage variations on conversion linearity. Simulation results demonstrate that the design achieves a wide output swing of 506 ps in a deep submicron process, with average power consumption maintained below 40 uW. Compared to conventional constant-slope control schemes, the LMD-VTC exhibits enhanced robustness to PVT variations when processing continuous analog signal mapping, providing an efficient foundational cell for scalable mixed-domain computing arrays."
+    },
+    "title": "A Highly Linear Mixed-Domain Voltage-to-Time Converter Capable of Performing Computation",
+    "author": "Jingyi Huang",
+    "citation_venue": "",
+    "status": {
+      "en": "Under review",
+      "zh": "审稿中"
+    }
+  }
+}

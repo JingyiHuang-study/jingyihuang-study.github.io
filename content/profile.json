@@ -1,0 +1,23 @@
+{
+  "name": {
+    "zh": "黄竞逸",
+    "en": "Jingyi Huang"
+  },
+  "email": "2023300902003@std.uestc.edu.cn",
+  "links": {
+    "github": "https://github.com/Luc1cifer",
+    "orcid": "https://orcid.org/0009-0004-1914-2305",
+    "googleScholar": null,
+    "researchGate": null
+  },
+  "publicationRule": "Only nonempty personal links are rendered.",
+  "education": {
+    "school": "Glasgow College Hainan, UESTC",
+    "degree": "Dual Bachelor's Degree Program in Electronic Information Engineering",
+    "period": "2023 - Present"
+  },
+  "emails": {
+    "uestc": "2023300902003@std.uestc.edu.cn",
+    "glasgow": "2959476H@student.gla.ac.uk"
+  }
+}

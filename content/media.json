@@ -1,0 +1,61 @@
+{
+  "multisensor-vehicle": {
+    "images": [
+      "assets/projects/multisensor-vehicle/front-45.webp",
+      "assets/projects/multisensor-vehicle/front.webp",
+      "assets/projects/multisensor-vehicle/pcb-layout.webp",
+      "assets/projects/multisensor-vehicle/rear-45.webp",
+      "assets/projects/multisensor-vehicle/side.webp",
+      "assets/projects/multisensor-vehicle/top.webp",
+      "assets/projects/multisensor-vehicle/underbody.webp"
+    ],
+    "cover": "assets/projects/multisensor-vehicle/front-45.webp",
+    "video": null
+  },
+  "cloud-claw": {
+    "images": [
+      "assets/projects/cloud-claw/image-1.webp",
+      "assets/projects/cloud-claw/image-2.webp"
+    ],
+    "cover": "assets/projects/cloud-claw/image-1.webp",
+    "video": "assets/projects/cloud-claw/demo.mp4"
+  },
+  "line-following": {
+    "images": [
+      "assets/projects/line-following/image-1.webp",
+      "assets/projects/line-following/image-2.webp",
+      "assets/projects/line-following/image-3.webp",
+      "assets/projects/line-following/image-4.webp",
+      "assets/projects/line-following/image-5.webp",
+      "assets/projects/line-following/image-6.webp"
+    ],
+    "cover": "assets/projects/line-following/image-1.webp",
+    "video": "assets/projects/line-following/demo.mp4"
+  },
+  "fpga-arm": {
+    "images": [
+      "assets/projects/fpga-arm/image-2.webp",
+      "assets/projects/fpga-arm/image-3.webp",
+      "assets/projects/fpga-arm/image-4.webp",
+      "assets/projects/fpga-arm/image-5.webp",
+      "assets/projects/fpga-arm/image-6.webp"
+    ],
+    "cover": "assets/projects/fpga-arm/image-3.webp",
+    "video": "assets/projects/fpga-arm/demo.mp4"
+  },
+  "knowledge-graph": {
+    "images": [],
+    "cover": "assets/projects/knowledge-graph/poster.jpg",
+    "video": "assets/projects/knowledge-graph/demo.mp4"
+  },
+  "six-axis-arm": {
+    "cover": "assets/projects/fpga-arm/image-1.webp",
+    "images": [],
+    "video": null
+  },
+  "openmv": {
+    "cover": "https://upload.wikimedia.org/wikipedia/commons/2/27/MnistExamples.png",
+    "images": [],
+    "video": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "visual": "fusion",
+  "homepageStructure": "selected-with-timeline",
+  "projectDetails": "inline-star",
+  "defaultLanguage": "en",
+  "contactDisplay": "academic-pair",
+  "mediaDelivery": "compressed-full-video",
+  "researchOrder": [
+    "yolo-cdc",
+    "relialoc",
+    "cim-vtc",
+    "pannet"
+  ],
+  "controlStyle": "grayscale-pills",
+  "researchSort": "reverse-chronological"
+}
